@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "أفق اليمن التعليمي2",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "افق اليمن التعليمي2",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "تطبيق أفق اليمن التعليمي الشامل للمنهج اليمني",
+  "id": "ufuq-yemen2",
+  "lang": "ar"
+}
